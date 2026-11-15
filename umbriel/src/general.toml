@@ -1,5 +1,5 @@
 [general]
-autostart = ["noctalia", "spotify-launcher", "equibop"]
+autostart = ["noctalia", "spotify-launcher", "vesktop"]
 mod_key = "Super"
 xwayland = true
 show_cheatsheet = false

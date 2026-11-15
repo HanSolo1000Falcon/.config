@@ -2,7 +2,7 @@
 default_scrolling_extent = 0.5
 
 [[window_rule]]
-match.app_id = "equibop"
+match.app_id = "vesktop"
 default_scrolling_extent = 0.667
 
 [[window_rule]]

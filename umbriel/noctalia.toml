@@ -1,5 +1,5 @@
 [colors]
-background = "#2b363bFF"
+background = "#222b2fFF"
 text_primary = "#f2f2f3FF"
 text_muted = "#afb4b6FF"
 accent_primary = "#8baec1FF"
@@ -18,6 +18,31 @@ outer = "#1a2023FF"
 background_tint = "#1a202388"
 badge = "#8baec1FF"
 workspace_background = "#1a2023FF"
+
+[colors.tab_bar]
+background = "#222b2fFF"
+text = "#afb4b6FF"
+active = "#8baec1FF"
+active_text = "#1b2022FF"
+active_unfocused = "#212b30FF"
+active_unfocused_text = "#f2f2f3FF"
+urgent = "#fd4663FF"
+urgent_text = "#1b2022FF"
+
+[colors.title_bar]
+background = "#222b2fFF"
+background_unfocused = "#1a2023FF"
+text = "#f2f2f3FF"
+text_unfocused = "#afb4b6FF"
+close = "#fd4663FF"
+close_glyph = "#1b2022FF"
+close_glyph_hover = "#1b2022FF"
+maximize = "#8baec1FF"
+maximize_glyph = "#1b2022FF"
+maximize_glyph_hover = "#1b2022FF"
+minimize = "#7c85b6FF"
+minimize_glyph = "#1b2022FF"
+minimize_glyph_hover = "#1b2022FF"
 
 [[window_rule]]
 match.is_scratchpad = true
