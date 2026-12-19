@@ -4,6 +4,7 @@ default_scrolling_extent = 0.5
 [[window_rule]]
 match.app_id = "vesktop"
 default_scrolling_extent = 0.667
+block_capture = true
 
 [[window_rule]]
 match.app_id = "Spotify"

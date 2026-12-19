@@ -33,7 +33,7 @@
 "Mod+F" = "spawn xdg-open $HOME"
 "Mod+Space" = "spawn noctalia msg panel-toggle launcher"
 
-"Mod+Alt+X" = "spawn poweroff"
+"Mod+Alt+Backspace" = "spawn poweroff"
 "Mod+Alt+L" = "spawn noctalia msg session lock"
 
 "Mod+H" = "window-focus-left"
