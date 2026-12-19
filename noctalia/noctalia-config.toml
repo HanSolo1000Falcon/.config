@@ -27,7 +27,9 @@ widget_order = [
     "desktop-widget-0000000000000005",
     "desktop-widget-0000000000000006",
     "desktop-widget-0000000000000007",
-    "desktop-widget-000000000000000a"
+    "desktop-widget-000000000000000a",
+    "desktop-widget-000000000000000b",
+    "desktop-widget-000000000000000c"
 ]
 
     [desktop_widgets.grid]
@@ -161,6 +163,35 @@ widget_order = [
 
         [desktop_widgets.widget.desktop-widget-000000000000000a.settings]
         background = false
+
+    [desktop_widgets.widget.desktop-widget-000000000000000b]
+    box_height = 176.0
+    box_width = 592.0
+    cx = 636.6900634765625
+    cy = 398.3880615234375
+    output = "DP-3"
+    placement_height = 1440.0
+    placement_width = 3440.0
+    rotation = -0.2617993950843811
+    type = "noctalia/lyrics:desktop"
+
+        [desktop_widgets.widget.desktop-widget-000000000000000b.settings]
+        active_color = "tertiary"
+        background_opacity = 0.0
+        color = "tertiary_container"
+        font_size = 96
+        width = 2708
+
+    [desktop_widgets.widget.desktop-widget-000000000000000c]
+    box_height = 0.0
+    box_width = 0.0
+    cx = 432.6551513671875
+    cy = 619.2965087890625
+    output = "DP-3"
+    placement_height = 1440.0
+    placement_width = 3440.0
+    rotation = -0.2617993950843811
+    type = "media_player"
 
 [location]
 auto_locate = true
@@ -636,7 +667,7 @@ widget_order = [
         title = ""
 
 [plugins]
-enabled = [ "noctalia/bongocat", "yuuto/calculator", "dotnetrob/cat", "nightwatch75/dns-switcher" ]
+enabled = [ "noctalia/bongocat", "yuuto/calculator", "dotnetrob/cat", "nightwatch75/dns-switcher", "noctalia/lyrics" ]
 
 [shell]
 font_family = "ComicShannsMono Nerd Font"
