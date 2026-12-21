@@ -7,7 +7,7 @@ order = [ "default" ]
     [bar.default]
     background_opacity = 0.7999999821186066
     center = [ "cat_2", "small_spacer", "clock", "small_spacer", "cat" ]
-    end = [ "battery", "network_rx", "network_tx" ]
+    end = [ "battery", "small_spacer", "network_rx", "network_tx" ]
     font_scale = 2.2499999571591616
     margin_edge = 10
     margin_ends = "5%"
@@ -704,6 +704,10 @@ path = "/home/falcon1k/.config/rice-pictures/Wallpapers/random/mr7h6163ry3h1.png
 bands = 8
 show_when_idle = true
 width = 250
+
+[widget.battery]
+font_scale = 0.5
+scale = 2.0
 
 [widget.cat]
 type = "dotnetrob/cat:cat"
