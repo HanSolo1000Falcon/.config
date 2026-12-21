@@ -165,10 +165,10 @@ widget_order = [
         background = false
 
     [desktop_widgets.widget.desktop-widget-000000000000000b]
-    box_height = 176.0
-    box_width = 592.0
-    cx = 636.6900634765625
-    cy = 398.3880615234375
+    box_height = 192.0
+    box_width = 768.0
+    cx = 549.6180419921875
+    cy = 413.43670654296875
     output = "DP-3"
     placement_height = 1440.0
     placement_width = 3440.0
@@ -177,10 +177,14 @@ widget_order = [
 
         [desktop_widgets.widget.desktop-widget-000000000000000b.settings]
         active_color = "tertiary"
+        background = false
+        background_color = "on_surface"
         background_opacity = 0.0
+        background_padding = 0
+        background_radius = 0
         color = "tertiary_container"
         font_size = 96
-        width = 2708
+        width = 4000
 
     [desktop_widgets.widget.desktop-widget-000000000000000c]
     box_height = 0.0
