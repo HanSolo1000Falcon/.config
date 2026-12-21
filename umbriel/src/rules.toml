@@ -13,3 +13,7 @@ default_scrolling_extent = 0.333
 [[window_rule]]
 match.app_id = "foot"
 opacity = 0.80
+
+[[layer_rule]]
+match.namespace = "^noctalia-notification$"
+block_capture = true
