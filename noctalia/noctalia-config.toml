@@ -6,7 +6,7 @@ order = [ "default" ]
 
     [bar.default]
     background_opacity = 0.7999999821186066
-    center = [ "cat_2", "small_spacer", "clock", "small_spacer", "cat" ]
+    center = [ "current", "big_spacer", "cat_2", "small_spacer", "clock", "small_spacer", "cat", "big_spacer", "mpvpaper" ]
     end = [ "battery", "small_spacer", "network_rx", "network_tx" ]
     font_scale = 2.2499999571591616
     margin_edge = 10
@@ -671,7 +671,7 @@ widget_order = [
         title = ""
 
 [plugins]
-enabled = [ "noctalia/bongocat", "yuuto/calculator", "dotnetrob/cat", "nightwatch75/dns-switcher", "noctalia/lyrics" ]
+enabled = [ "noctalia/bongocat", "dotnetrob/cat", "noctalia/lyrics", "thaer99ob/default-apps", "noctalia/mpvpaper" ]
 
 [shell]
 font_family = "ComicShannsMono Nerd Font"
@@ -713,6 +713,10 @@ width = 250
 font_scale = 0.5
 scale = 2.0
 
+[widget.big_spacer]
+length = 100
+type = "spacer"
+
 [widget.cat]
 type = "dotnetrob/cat:cat"
 
@@ -726,6 +730,11 @@ format = "{:%H:%M:%S %d-%m-%y}"
 capsule_fill = "primary"
 scale = 1.5
 
+[widget.current]
+font_scale = 0.5
+scale = 2.0
+type = "thaer99ob/default-apps:current"
+
 [widget.launcher]
 capsule_fill = "primary"
 
@@ -734,6 +743,11 @@ art_size = 32
 artist_first = true
 max_length = 800
 min_length = 84
+
+[widget.mpvpaper]
+font_scale = 0.5
+scale = 2.0
+type = "noctalia/mpvpaper:mpvpaper"
 
 [widget.network_rx]
 font_scale = 0.5
